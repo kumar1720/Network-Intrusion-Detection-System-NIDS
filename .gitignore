@@ -1,0 +1,22 @@
+# Environments
+venv/
+.env
+.venv
+env/
+
+# Data
+Dataset/
+*.txt
+*.arff
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
